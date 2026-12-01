@@ -5,10 +5,11 @@ class pile_entier {
 
 public:
     pile_entier(int);
-
-    ~pile_entier();
+    
     void empile(int);
     int depile();
     int pleine();
     int vide();
+
+    ~pile_entier();
 };

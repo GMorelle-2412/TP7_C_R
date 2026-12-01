@@ -40,12 +40,12 @@
     <ClCompile Include="main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\Ex1\pile_entier.cpp">
+    <ClCompile Include="pile_entier.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\Ex1\pile_entier.h">
+    <ClInclude Include="pile_entier.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

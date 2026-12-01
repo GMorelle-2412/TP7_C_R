@@ -3,11 +3,12 @@
 
 using namespace std;
 
-pile_entier::pile_entier(int taille) {
+pile_entier::pile_entier(int taille = 20) {
 	this->pile = new int[taille];
 	this->taille = taille;
 	this->hauteur = 0;
 }
+
 
 void pile_entier::empile(int valeur) {
 	this->pile[this->hauteur] = valeur;
@@ -70,6 +71,7 @@ int pile_entier::vide() {
 
 	return 0;
 }
+
 
 pile_entier::~pile_entier() {
 	delete this->pile;
