@@ -16,17 +16,11 @@ TP7PartieQT::TP7PartieQT(QWidget *parent)
 void TP7PartieQT::affiche_pile() {
     QTextBrowser* zone = ui.textBrowser;
 
-    /*for (int i = 0; i < pile->get_hauteur(); i++) {
-        zone->setMarkdown(QString::number(pile->get_pile()[i]));
-    }*/
-
-    /*char string;
+    QString string;
     for (int i = 0; i < pile->get_hauteur(); i++) {
-        string = pile->get_pile()[i];
+        string = string + "|  " + QString::number(pile->get_pile()[i]) + "  |";
     }
-    zone->setMarkdown(QString::number(string));*/
-
-    //const char* c = string.toStdString().c_str();
+    zone->setMarkdown(string);
 }
 
 void TP7PartieQT::bouton_empile(){
